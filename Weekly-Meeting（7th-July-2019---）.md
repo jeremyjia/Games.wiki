@@ -2,7 +2,7 @@
   littleflute, jeremyjia, xiyu
 
 ### Task finished:
-       * SearchPathDemo Javascript version. (Jeremyjia)
+       *** **SearchPathDemo Javascript version. (Jeremyjia)
          * This version implemention is based on DFS algorithm.
        * Setup Android studio development and run test demo. (Jeremyjia)
 
