@@ -11,6 +11,7 @@
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
   *  Write a user guide for the library "blClass.js". (Littleflute)
+  * Research AI algorithm for the 3x3 Game. (Jeremyjia)
    * Implement SearchPathDemo Android version. (Jeremyjia)
         * Have done the mouse event and drawing board.   
 
@@ -22,7 +23,7 @@
      * Implement of BFS algorithm.(Jeremyjia)
      * Implement edit map function. (Xiyu)
      * Implement save and loade map function. (TBD)
-  * Research AI algorithm for the 3x3 Game. (Jeremyjia)
+
   * Adding check method to make sure 3x3 Game have solution. (TBD)
   * Research "Projects" function of GitHub. (Xiyu)
 
