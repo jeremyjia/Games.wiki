@@ -1,2 +1,6 @@
 How to sync the forked code with author source code 
 * https://blog.csdn.net/GMingZhou/article/details/78790332
+
+
+Github issues 
+* https://www.jianshu.com/p/0ba1fc9dbcbe
