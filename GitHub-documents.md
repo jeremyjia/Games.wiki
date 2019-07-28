@@ -4,3 +4,4 @@ How to sync the forked code with author source code
 
 Github issues 
 * https://www.jianshu.com/p/0ba1fc9dbcbe
+* https://www.jianshu.com/p/a0c7d0482415
