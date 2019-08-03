@@ -21,7 +21,7 @@
      * If the init array is [8,7,6, 5,4,3, 2,1,9] the AI search will be no response.（OOM）
      * Implement of importing a map from a comment. (TBD)
   * Implement SearchPathDemo Android version. (Jeremyjia)
-        * Have done the mouse event and drawing board. 
+      * Have done the mouse event and drawing board. 
   * Active "https://littleflute.oschina.io/beautifullover". (TBD)
   * 研究如何在线播放一个音视频文件（流），不是下载文件播放. (Xiyu)
  
