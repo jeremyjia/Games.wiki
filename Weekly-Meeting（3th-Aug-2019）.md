@@ -2,8 +2,8 @@
   littleflute, jeremyjia, (xiyu)
 
 ### Task finished:
-    Research and confirm if Github provide a way to write a comment. (Jeremyjia)
-    How to use "Release" page to save big size files. (Littleflute)
+  * Research and confirm if Github provide a way to write a comment. (Jeremyjia)
+  * We can "Release" page to save big size files. (Littleflute)
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
@@ -25,7 +25,7 @@
   * Active "https://littleflute.oschina.io/beautifullover". (TBD)
   * 研究如何在线播放一个音视频文件（流），不是下载文件播放. (Xiyu)
  
-总统目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
+总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 ### 近期目标:
    1. 定版发行一个播放器软件.
    2. 发布推箱子或者Gline Game.(TBD)
