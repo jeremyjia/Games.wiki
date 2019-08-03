@@ -3,7 +3,7 @@
 
 ### Task finished:
   * Research and confirm if Github provide a way to write a comment. (Jeremyjia)
-  * We can "Release" page to save big size files. (Littleflute)
+  * We can use "Release" page to save big size files. (Littleflute)
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
