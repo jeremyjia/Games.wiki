@@ -21,12 +21,12 @@
       * The UI presentation is not correct on real phone or virtual phone.
          * Use the Camera and ViewPort class to resolve.
    * Research and confirm that Github providing a way to write a comment. (Jeremyjia)
-      * https://github.com/settings/tokens
+      * https://developer.github.com/v3/guides/getting-started
       * https://github.com/jeremyjia/Games/tree/master/issues/21
-   * Relase 3x3Game Android app, user can download it from:
-        * https://github.com/jeremyjia/Games/releases
+   * Relase 3x3Game Android app 0.1.4, user can download it from:
+        * https://github.com/jeremyjia/Games/releases/tag/3x3Gamev0.1.4
    
 ### Others:
 Understanding and improvement the way of team communication and cultivating good thinking.
-总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
+
 
