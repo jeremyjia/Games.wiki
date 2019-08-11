@@ -5,8 +5,10 @@ How to sync the forked code with author source code
 Github issues 
 * https://www.jianshu.com/p/0ba1fc9dbcbe
 * https://www.jianshu.com/p/a0c7d0482415
+
 fbf22eeec3879587c82a8427d93cf682c13a2f89
 7895f3eb0271620f7a5ad606896258a549fd8e15
+528805ab7284427d55188bc503d5bed7d739590d
 
 Github token and API document
 * https://developer.github.com/v3/guides/getting-started/
