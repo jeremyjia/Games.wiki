@@ -11,3 +11,9 @@ fbf22eeec3879587c82a8427d93cf682c13a2f89
 Github token and API document
 * https://developer.github.com/v3/guides/getting-started/
 * https://github.com/settings/tokens
+
+
+{
+  "message": "API rate limit exceeded for 123.115.139.33. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)",
+  "documentation_url": "https://developer.github.com/v3/#rate-limiting"
+}
