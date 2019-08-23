@@ -6,6 +6,8 @@ Github issues
 * https://www.jianshu.com/p/0ba1fc9dbcbe
 * https://www.jianshu.com/p/a0c7d0482415
 
+OLD:
+
 fbf22eeec3879587c82a8427d93cf682c13a2f89
 
 7895f3eb0271620f7a5ad606896258a549fd8e15
@@ -14,7 +16,7 @@ fbf22eeec3879587c82a8427d93cf682c13a2f89
 
 65d796cd3a29b4dbab37c02624d6b6651c61eedb 
 
-f89b0eccf74c65a6551360062c3e4798d0df4577
+f89b0eccf74c65a6551360062c3e4798d0df4577(Current)
 
 Github token and API document
 * https://developer.github.com/v3/guides/getting-started/
