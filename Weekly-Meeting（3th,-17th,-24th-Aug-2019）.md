@@ -16,7 +16,7 @@
    * Write a MediaPlayer sample. (Littleflute)
       * Lyrics Editor
    * CChess P2P.(Littleflute)
-      *遇到一个只显示一个车的问题
+      * 遇到一个只显示一个车的问题
    * 五子棋P2P. (Jeremyjia)
    * 公众号白名单. (Xiyu)
    * Chat 程序增加数据加密功能.(Xiyu)
@@ -34,7 +34,11 @@
       * Have done the mouse event and drawing board. 
   * Active "https://littleflute.oschina.io/beautifullover". (TBD)
   * 研究如何在线播放一个音视频文件（流媒体技术），不是下载文件播放. (Xiyu)
+  * Android版本的程序实现类似插件功能.(TBD)
+      * 插件应该是运行时的概念，可以随时装卸，此处的需求应该是一个高效的管理配置我们的demo程序问题.
   * 聊天室程序.(Jeremyjia, Xiyu)
+  * 研究JIN技术在手机上的实现. (Jeremyjia)
+     *  Java与C,C++,JS等语言的调用问题
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 
