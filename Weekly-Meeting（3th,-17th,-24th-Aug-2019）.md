@@ -3,16 +3,24 @@
 
 ### Task finished:
   * Research and confirm if Github provide a way to write a comment. (Jeremyjia)
-  * We can use "Release" page to save big size files. (Littleflute)
+  * We can use "Release" page to save big sized files. (Littleflute)
   * Write a chat demo to verify the feasibility of P2P chess.(Jeremyjia)
+  * 用微信公众号发布一篇文章，敦煌游记1(xiyu)
+       *  公众号类似一家报社，我们用它来推广我们的东西，技术，英语，游记...
+  * android Chat. (Jeremyjia)
+       * Based on github API and libgdx'Net interface to implement.
+       * P2P chat the similar options as implemented in JS.
+       * Support only limited Chinese character input.(Hiero.jar tool)
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
       * Lyrics Editor
-   * 用微信公众号发布一篇文章，先熟悉技术，再考虑内容(xiyu)
-        * 公众号类似一家报社，我们用它来推广我们的程序，当然不限于程序方面的
+   * CChess P2P.(Littleflute)
+      *遇到一个只显示一个车的问题
    * 五子棋P2P. (Jeremyjia)
-   * 聊天室程序.(Jeremyjia, Xiyu)
+   * 公众号白名单. (Xiyu)
+   * Chat 程序增加数据加密功能.(Xiyu)
+
 
 ### Task to do:
   * Feature request for SearchPathDemo of JavaScript version. (Jeremyjia Xiyu)
@@ -26,6 +34,7 @@
       * Have done the mouse event and drawing board. 
   * Active "https://littleflute.oschina.io/beautifullover". (TBD)
   * 研究如何在线播放一个音视频文件（流媒体技术），不是下载文件播放. (Xiyu)
+  * 聊天室程序.(Jeremyjia, Xiyu)
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 
