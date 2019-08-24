@@ -1,5 +1,6 @@
 ## Useful link:
-* https://github.com/libgdx/libgdx/wiki
+* Official page https://github.com/libgdx/libgdx/wiki
+* API doc https://libgdx.badlogicgames.com/ci/nightlies/docs/api/
 
 
 ## Trobleshooting
