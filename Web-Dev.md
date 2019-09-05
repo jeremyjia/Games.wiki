@@ -10,3 +10,4 @@ https://gitee.com/littleflute/BeautifulLover/issues/I90W4
 
 ### [转载]SVG矢量图绘制
 https://blog.csdn.net/u013040887/article/details/81911837
+http://www.html5tricks.com/18-svg-animations.html
