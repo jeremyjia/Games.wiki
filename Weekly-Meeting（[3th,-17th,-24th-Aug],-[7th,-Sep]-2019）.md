@@ -1,5 +1,5 @@
 ### Members: 
-  littleflute, jeremyjia, (xiyu)
+  littleflute, jeremyjia, xiyu
 
 ### Task finished:
   * Research and confirm if Github provide a way to write a comment. (Jeremyjia)
@@ -7,10 +7,17 @@
   * Write a chat demo to verify the feasibility of P2P chess.(Jeremyjia)
   * 用微信公众号发布一篇文章，敦煌游记1(xiyu)
        *  公众号类似一家报社，我们用它来推广我们的东西，技术，英语，游记...
+       * 公众号白名单. (Xiyu)
+  * 微信公众号历史性收益. (Littleflute)
+       *腾讯策略调整,广告功能被开通(500人关注)
   * android Chat. (Jeremyjia)
        * Based on github API and libgdx'Net interface to implement.
        * P2P chat the similar options as implemented in JS.
        * Support only limited Chinese character input.(Hiero.jar tool)
+  * P2P five (Jeremyjia, 五子棋在线)
+       * Json format to save data. #36
+       * Turn.
+       * Current pos.
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
@@ -18,9 +25,11 @@
    * CChess P2P.(Littleflute)
       * 遇到一个只显示一个车的问题
    * 五子棋P2P. (Jeremyjia)
-   * 公众号白名单. (Xiyu)
+       * 胜负判断
+       * 与Chat集成
    * Chat 程序增加数据加密功能.(Xiyu)
-
+       * Comment Id
+       * Read, Write
 
 ### Task to do:
   * Feature request for SearchPathDemo of JavaScript version. (Jeremyjia Xiyu)
@@ -37,15 +46,21 @@
   * Android版本的程序实现类似插件功能.(TBD)
       * 插件应该是运行时的概念，可以随时装卸，此处的需求应该是一个高效的管理配置我们的demo程序问题.
   * 聊天室程序.(Jeremyjia, Xiyu)
+  * 用Java解析SVG文件，实现绘图.(TBD)
+  * 重温MVC设计模式，灵活运用到现有的设计中. (All)
+  * 关于聊天程序与下棋程序的虚拟现实设计. (Jeremyjia)
+  * 关于Android APP的插件设计.(TBD)
   * 研究JIN技术在手机上的实现. (Jeremyjia)
      *  Java与C,C++,JS等语言的调用问题
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 
 感受：程序应具备虚拟现实的功能，应运用设计模式的思想，应具备人工智能的因素，加强互动和交流，一个APP多种功能
+      做东西尽量做到精致，细心打磨
 ### 近期目标:
    1. 定版发行一个播放器软件.
    2. 发布推箱子或者Gline Game.(TBD)
    3. 中国象棋双人对弈.(可行性验证已完成)
-   4. 五子棋双人对弈.
+   4. 五子棋双人对弈. (基本功能已实现)
    5. 聊天室(基于GitHub API实现)，支持多种客户端，如MFC，Android，JavaScript...
+   
