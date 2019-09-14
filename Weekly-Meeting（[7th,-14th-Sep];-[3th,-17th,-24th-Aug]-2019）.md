@@ -10,7 +10,7 @@
        *  公众号白名单. (Xiyu)
        *  WeixinJSBridge 关注指定的公众号.(研究失败，可能是腾讯已经废弃相关的API)
   * 微信公众号历史性收益. (Littleflute)
-       *腾讯策略调整,广告功能被开通(500人关注)
+       *  腾讯策略调整,广告功能被开通(500人关注)
   * android Chat. (Jeremyjia)
        * Based on github API and libgdx'Net interface to implement.
        * P2P chat the similar options as implemented in JS.
