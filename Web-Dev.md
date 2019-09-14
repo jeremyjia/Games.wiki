@@ -24,3 +24,6 @@ https://www.open-open.com
 https://www.cnblogs.com/zzuIvy/p/careGongzhonghao.html
 
 https://www.cnblogs.com/benpao/p/3395413.html
+
+## [GitHub Webhooks research]
+https://www.jianshu.com/p/55209f1031e8
