@@ -7,7 +7,8 @@
   * Write a chat demo to verify the feasibility of P2P chess.(Jeremyjia)
   * 用微信公众号发布一篇文章，敦煌游记1(xiyu)
        *  公众号类似一家报社，我们用它来推广我们的东西，技术，英语，游记...
-       * 公众号白名单. (Xiyu)
+       *  公众号白名单. (Xiyu)
+       *  WeixinJSBridge 关注指定的公众号.(研究失败，可能是腾讯已经废弃相关的API)
   * 微信公众号历史性收益. (Littleflute)
        *腾讯策略调整,广告功能被开通(500人关注)
   * android Chat. (Jeremyjia)
@@ -18,6 +19,9 @@
        * Json format to save data. #36
        * Turn.
        * Current pos.
+  * JS Chat 程序增加Command功能.(Jeremyjia)
+       * 关于聊天程序与下棋程序的集成(虚拟现实)
+       * 通过CMD:number调出目前的JS程序，类似一个插件调用的接口
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
@@ -30,6 +34,7 @@
    * Chat 程序增加数据加密功能.(Xiyu)
        * Comment Id
        * Read, Write
+   * JS Chat 用户管理功能设计.(Jeremyjia, Littleflute)
 
 ### Task to do:
   * Feature request for SearchPathDemo of JavaScript version. (Jeremyjia Xiyu)
@@ -48,7 +53,7 @@
   * 聊天室程序.(Jeremyjia, Xiyu)
   * 用Java解析SVG文件，实现绘图.(TBD)
   * 重温MVC设计模式，灵活运用到现有的设计中. (All)
-  * 关于聊天程序与下棋程序的虚拟现实设计. (Jeremyjia)
+  * 学习JavaScript的闭包用法.(Jeremyjia)
   * 关于Android APP的插件设计.(TBD)
   * 研究JIN技术在手机上的实现. (Jeremyjia)
      *  Java与C,C++,JS等语言的调用问题
