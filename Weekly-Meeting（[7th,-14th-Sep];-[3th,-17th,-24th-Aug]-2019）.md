@@ -50,11 +50,12 @@
   * 研究如何在线播放一个音视频文件（流媒体技术），不是下载文件播放. (Xiyu)
   * Android版本的程序实现类似插件功能.(TBD)
       * 插件应该是运行时的概念，可以随时装卸，此处的需求应该是一个高效的管理配置我们的demo程序问题.
+      * 关于Android APP的插件设计.(TBD)
   * 聊天室程序.(Jeremyjia, Xiyu)
+  * 研究GitHub的webhooks功能. (TBD)
   * 用Java解析SVG文件，实现绘图.(TBD)
   * 重温MVC设计模式，灵活运用到现有的设计中. (All)
   * 学习JavaScript的闭包用法.(Jeremyjia)
-  * 关于Android APP的插件设计.(TBD)
   * 研究JIN技术在手机上的实现. (Jeremyjia)
      *  Java与C,C++,JS等语言的调用问题
  
