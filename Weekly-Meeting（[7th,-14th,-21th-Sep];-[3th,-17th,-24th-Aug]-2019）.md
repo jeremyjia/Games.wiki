@@ -27,7 +27,7 @@
   * 不同的App程序可以同时安装到手机(Xiyu)
        * 通过application id解决
   * 利用ngrok技术将个人电脑搭建成对外的服务器(Jeremyjia)
-       * 初步验证成功
+       * 初步验证成功技术可行性
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
