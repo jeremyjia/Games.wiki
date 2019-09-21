@@ -25,6 +25,8 @@
        * 关于聊天程序与下棋程序的集成(虚拟现实)
        * 通过CMD:number调出目前的JS程序，类似一个插件调用的接口
   * 不同的App程序可以同时安装到手机(Xiyu)
+  * 利用ngrok技术将个人电脑搭建成对外的服务器(Jeremyjia)
+       * 初步验证成功
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
