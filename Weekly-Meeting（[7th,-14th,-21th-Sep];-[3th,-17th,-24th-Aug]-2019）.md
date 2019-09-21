@@ -19,9 +19,12 @@
        * Json format to save data. #36
        * Turn.
        * Current pos.
+       * 增加登录用户名显示，名字是随机的
+       * 记录哪个用户下的棋子
   * JS Chat 程序增加Command功能.(Jeremyjia)
        * 关于聊天程序与下棋程序的集成(虚拟现实)
        * 通过CMD:number调出目前的JS程序，类似一个插件调用的接口
+  * 不同的App程序可以同时安装到手机(Xiyu)
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
