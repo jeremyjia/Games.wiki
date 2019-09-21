@@ -63,6 +63,9 @@
   * 学习JavaScript的闭包用法.(Jeremyjia)
   * 研究JIN技术在手机上的实现. (Jeremyjia)
      *  Java与C,C++,JS等语言的调用问题
+  * c5.js alert("The http status code:"+xmlHttpReg.status); 换一种形式提示
+      * 原因确认. 多个Comments，多个Token
+      * 换一种形式提示，如直接在页面上有个状态栏
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 
