@@ -4,6 +4,7 @@
 ### Github issues 
 * https://www.jianshu.com/p/0ba1fc9dbcbe
 * https://www.jianshu.com/p/a0c7d0482415
+* https://www.jianshu.com/p/dee7f4b935c7
 
 ### Github token and API document
 * OLD:
