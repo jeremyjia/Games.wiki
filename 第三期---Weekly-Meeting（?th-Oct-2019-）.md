@@ -7,7 +7,7 @@
    * Write a MediaPlayer sample. (Littleflute)
       * Lyrics Editor
    * CChess P2P.(Littleflute)
-      * 遇到一个只显示一个车的问题
+      * 遇到一个只显示一个车的问题（已解决）
    * 五子棋P2P. (Jeremyjia)
        * 胜负判断
        * 与Chat集成
