@@ -3,6 +3,7 @@
 
 ### Task finished:
   * 学习W3school.com, 研究Node.js与PostgreSQL数据库的集成（littleflute）
+      * https://node-postgres.com
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
