@@ -1,5 +1,5 @@
 ### Members: 
-  littleflute, jeremyjia, xiyu
+  littleflute, jeremyjia, (xiyu)
 
 ### Task finished:
 
@@ -41,11 +41,13 @@
   * c5.js alert("The http status code:"+xmlHttpReg.status); 换一种形式提示
       * 原因确认. 多个Comments，多个Token
       * 换一种形式提示，如直接在页面上有个状态栏
+  * 主页上实现定制功能.（TBD）
+      * 主页上的主框架是统一的，其中的某个BODY部分是可以定制的，如目前的唐老鸭，天气预报
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
 
 感受：程序应具备虚拟现实的功能，应运用设计模式的思想，应具备人工智能的因素，加强互动和交流，一个APP多种功能
-      做东西尽量做到精致，细心打磨
+      做东西尽量做到精致，细心打磨。使用GitHub开发时要善于运用分支，勇于面对和解决冲突
 ### 近期目标:
    1. 定版发行一个播放器软件.
    2. 发布推箱子或者Gline Game.(TBD)
