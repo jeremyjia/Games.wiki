@@ -1,5 +1,5 @@
 ### Members: 
-  littleflute, jeremyjia, (xiyu)
+  littleflute, jeremyjia, xiyu
 
 ### Task finished:
   * 学习W3school.com, 研究Node.js与PostgreSQL数据库的集成（littleflute）
@@ -16,7 +16,12 @@
    * Chat 程序增加数据加密功能.(Xiyu)
        * Comment Id
        * Read, Write
-   * JS Chat 用户管理功能设计.(Jeremyjia, Littleflute)
+   * JS Chat 用户管理功能设计.(Jeremyjia)
+       * 定义数据存储格式
+   * 基于Node.js操作Mysql数据库.(Littleflute)
+       * 数据表展示，给每行数据定义删除方法
+   * Android APP学习(Xiyu)
+       * Hello World！
 
 ### Task to do:
   * Feature request for SearchPathDemo of JavaScript version. (Jeremyjia Xiyu)
