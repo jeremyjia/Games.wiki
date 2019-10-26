@@ -7,6 +7,8 @@
       * 实现数据库的删除功能，并且验证ngrok.
  * 学习Android APP开发.(xiyu)
       * FirstDemo程序
+ * 举手之劳，坚持每天发布公众号文章，打造以漂泊者乐园为主号的公众号联盟.(littleflute)
+     * 英语号，编程号，音乐号...
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
@@ -60,6 +62,8 @@
 
 感受：程序应具备虚拟现实的功能，应运用设计模式的思想，应具备人工智能的因素，加强互动和交流，一个APP多种功能
       做东西尽量做到精致，细心打磨。使用GitHub开发时要善于运用分支，勇于面对和解决冲突
+
+       
 ### 近期目标:
    1. 定版发行一个播放器软件.
    2. 发布推箱子或者Gline Game.(TBD)
