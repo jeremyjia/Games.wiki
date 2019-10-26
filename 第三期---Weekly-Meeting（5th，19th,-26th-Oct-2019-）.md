@@ -4,6 +4,9 @@
 ### Task finished:
   * 学习W3school.com, 研究Node.js与PostgreSQL数据库的集成（littleflute）
       * https://node-postgres.com
+      * 实现数据库的删除功能，并且验证ngrok.
+ * 学习Android APP开发.(xiyu)
+      * FirstDemo程序
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
