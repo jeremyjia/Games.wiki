@@ -2,29 +2,34 @@
   littleflute, jeremyjia, xiyu
 
 ### Task finished:
-  * 学习W3school.com, 研究Node.js与PostgreSQL数据库的集成（littleflute）
-      * https://node-postgres.com
-      * 实现数据库的删除功能，并且验证ngrok.
+  * 学习W3school.com, 研究Node.js与数据库的集成（littleflute）
+     * 研究Node.js与PostgreSQL数据库的集成：https://node-postgres.com (与Postgres数据库的集成TBD)
+     * 基于Node.js操作Mysql数据库.
+         * 数据表展示，给每行数据定义删除方法
+         * 实现数据库的数据添加与删除功能，并且验证ngrok.
  * 学习Android APP开发.(xiyu)
       * FirstDemo程序
  * 举手之劳，坚持每天发布公众号文章，打造以漂泊者乐园为主号的公众号联盟.(littleflute)
      * 英语号，编程号，音乐号...
+     * 技术文章一篇完全二叉树的判断.(Jeremyjia)
+     * 微信公众号菜单调整, 苹果认证.(Xiyu)
+ * CChess P2P.(Littleflute)
+     * “chat模块” & “cchess模块” 通信设计（观察者设计模式应用）
+     * “cchess模块” c7Test.html 实现：摆棋功能
+ * JS Chat 用户管理功能设计.(Jeremyjia)
+     * 定义数据存储格式
+     * 重构代码，实现Ajax封装
+     * 用户清理功能
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
       * Lyrics Editor
-   * CChess P2P.(Littleflute)
-      * 遇到一个只显示一个车的问题（已解决）
    * 五子棋P2P. (Jeremyjia)
        * 胜负判断
        * 与Chat集成
-   * Chat 程序增加数据加密功能.(Xiyu)
+   * Chat程序增加数据加密功能.(Xiyu)
        * Comment Id
        * Read, Write
-   * JS Chat 用户管理功能设计.(Jeremyjia)
-       * 定义数据存储格式
-   * 基于Node.js操作Mysql数据库.(Littleflute)
-       * 数据表展示，给每行数据定义删除方法
    * Android APP学习(Xiyu)
        * Hello World！
 
