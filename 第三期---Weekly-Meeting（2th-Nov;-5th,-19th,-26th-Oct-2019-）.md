@@ -3,7 +3,7 @@
 
 ### Task finished:
   * 学习W3school.com, 研究Node.js与数据库的集成（littleflute）
-     * 研究Node.js与PostgreSQL数据库的集成：https://node-postgres.com (与Postgres数据库的集成TBD)
+     * 研究Node.js与PostgreSQL数据库的集成：https://node-postgres.com
      * 基于Node.js操作Mysql数据库.
          * 数据表展示，给每行数据定义删除方法
          * 实现数据库的数据添加与删除功能，并且验证ngrok.
@@ -11,14 +11,14 @@
       * FirstDemo程序
  * 举手之劳，坚持每天发布公众号文章，打造以漂泊者乐园为主号的公众号联盟.(littleflute)
      * 英语号，编程号，音乐号...
-     * 技术文章一篇完全二叉树的判断.(Jeremyjia)
-     * 微信公众号菜单调整, 苹果认证.(Xiyu)
+     * 技术文章一篇，完全二叉树的判断.(Jeremyjia)
+     * 微信公众号菜单调整, 一篇关于苹果认证的原创技术文章.(Xiyu)
  * CChess P2P.(Littleflute)
      * “chat模块” & “cchess模块” 通信设计（观察者设计模式应用）
      * “cchess模块” c7Test.html 实现：摆棋功能
  * JS Chat 用户管理功能设计.(Jeremyjia)
      * 定义数据存储格式
-     * 重构代码，实现Ajax封装
+     * 重构代码，实现Ajax封装操作GitHub Comments
      * 用户清理功能
 
 ###  Task inprogress:
@@ -31,7 +31,6 @@
        * Comment Id
        * Read, Write
    * Android APP学习(Xiyu)
-       * Hello World！
 
 ### Task to do:
   * Feature request for SearchPathDemo of JavaScript version. (Jeremyjia Xiyu)
