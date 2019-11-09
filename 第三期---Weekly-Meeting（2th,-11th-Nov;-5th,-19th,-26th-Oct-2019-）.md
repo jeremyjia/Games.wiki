@@ -19,6 +19,8 @@
  * CChess P2P.(Littleflute)
      * “chat模块” & “cchess模块” 通信设计（观察者设计模式应用）
      * “cchess模块” c7Test.html 实现：摆棋功能
+     * 限定下棋的双方，其他人为旁观者
+     * 素材编辑，fromatFactory介绍
  * JS Chat 用户管理功能设计.(Jeremyjia)
      * 定义数据存储格式
      * 重构代码，实现Ajax封装操作GitHub Comments
