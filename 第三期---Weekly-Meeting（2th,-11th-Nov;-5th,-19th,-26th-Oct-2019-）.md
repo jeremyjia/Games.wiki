@@ -9,9 +9,12 @@
          * 实现数据库的数据添加与删除功能，并且验证ngrok.
  * 学习Android APP开发.(xiyu)
       * FirstDemo程序
+      * 实现登录界面
+      * 用户列表图片姓名
  * 举手之劳，坚持每天发布公众号文章，打造以漂泊者乐园为主号的公众号联盟.(littleflute)
      * 英语号，编程号，音乐号...
      * 技术文章一篇，完全二叉树的判断.(Jeremyjia)
+     * 技术文章一篇，快速排序的应用.(Jeremyjia)
      * 微信公众号菜单调整, 一篇关于苹果认证的原创技术文章.(Xiyu)
  * CChess P2P.(Littleflute)
      * “chat模块” & “cchess模块” 通信设计（观察者设计模式应用）
@@ -20,6 +23,7 @@
      * 定义数据存储格式
      * 重构代码，实现Ajax封装操作GitHub Comments
      * 用户清理功能
+     * 两个Token，403错误的验证
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
