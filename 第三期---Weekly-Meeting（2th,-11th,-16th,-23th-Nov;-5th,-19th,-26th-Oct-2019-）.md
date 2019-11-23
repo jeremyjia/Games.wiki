@@ -26,6 +26,8 @@
      * 重构代码，实现Ajax封装操作GitHub Comments
      * 用户清理功能
      * 两个Token，403错误的验证
+ * Scratch介绍.(Littleflute)
+     * https://scratch.mit.edu
 
 ###  Task inprogress:
    * Write a MediaPlayer sample. (Littleflute)
@@ -66,6 +68,8 @@
   * 主页上实现定制功能.（TBD）
       * 主页上的主框架是统一的，其中的某个BODY部分是可以定制的，如目前的唐老鸭，天气预报
       * 实现换肤功能
+ * 微信公众号视频合成.（TBD）
+      * AVI, scratch...
 
  
 总体目标：我们所写的这些程序，不仅仅只是以单纯的学习娱乐为目的，最终目标是能够给他人和社会带来价值.
