@@ -1,1 +1,2 @@
-Weekly meeting
+Members:
+littleflute, jeremyjia, xiyu
