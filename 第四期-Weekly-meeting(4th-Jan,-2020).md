@@ -1,2 +1,2 @@
-Members:
+* Members:
 littleflute, jeremyjia, xiyu
