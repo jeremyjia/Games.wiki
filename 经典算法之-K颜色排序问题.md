@@ -1,11 +1,13 @@
 package com;
+
 public class Solution {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		// K颜色排序问题
-		int k = 5;
+		int k = 5;// 4
 		int colurs[] = { 3, 1, 0, 3, 2, 4, 0, 1, 3, 0, 4, 1, 4, 2, 3, 2 };
+		// int colurs[] = { 3, 1, 0, 3, 2, 0, 2, 1 };
 		sortColors(colurs, k);
 		for (int c : colurs) {
 			System.out.println(c);
@@ -20,7 +22,7 @@ public class Solution {
 		int min = 0;
 		int max = k - 1;
 		while (min < max) {
-			while (index < right) {
+			while (index <= right) {
 				if (a[index] == max) {
 					swap(a, index, right);
 					right--;
