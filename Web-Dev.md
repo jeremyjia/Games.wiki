@@ -42,3 +42,6 @@ https://www.iqiyi.com/v_19rse66y2s.html#curid=2997245800_e14c7f089caf51057329c4e
 边下边播
 https://blog.csdn.net/Crab0314/article/details/80135695
 https://blog.csdn.net/qugengting/article/details/89303071
+
+## [用AWS构建代理]
+ssh -D 4567 -i "jeremy1" ubuntu@ec2-54-214-72-60.us-west-2.compute.amazonaws.com
