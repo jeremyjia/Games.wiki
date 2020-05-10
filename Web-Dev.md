@@ -45,3 +45,6 @@ https://blog.csdn.net/qugengting/article/details/89303071
 
 ## [用AWS构建代理]
 ssh -D 4567 -i "jeremy1" ubuntu@ec2-54-214-72-60.us-west-2.compute.amazonaws.com
+
+## [Swagger]
+https://www.jianshu.com/p/8033ef83a8ed
