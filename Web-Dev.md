@@ -35,7 +35,7 @@ https://ngrok.com/docs
 ## [Nodejs study]
 https://www.runoob.com/nodejs/nodejs-restful-api.html
 
-Englinsh
+## [考研英语辅导]
 https://www.iqiyi.com/v_19rse66y2s.html#curid=2997245800_e14c7f089caf51057329c4e0da2373b2
 
 
