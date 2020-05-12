@@ -51,4 +51,5 @@ https://www.jianshu.com/p/8033ef83a8ed
 
 ## [Mac安装SDKMAN]
 curl -s "https://get.sdkman.io" | bash
+
 source "$HOME/.sdkman/bin/sdkman-init.sh"
