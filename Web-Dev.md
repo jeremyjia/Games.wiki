@@ -48,3 +48,7 @@ ssh -D 4567 -i "jeremy1" ubuntu@ec2-54-214-72-60.us-west-2.compute.amazonaws.com
 
 ## [Swagger]
 https://www.jianshu.com/p/8033ef83a8ed
+
+## [Mac安装SDKMAN]
+curl -s "https://get.sdkman.io" | bash
+source "$HOME/.sdkman/bin/sdkman-init.sh"
