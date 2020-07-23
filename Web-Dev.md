@@ -37,6 +37,8 @@ https://www.runoob.com/nodejs/nodejs-restful-api.html
 
 ## [考研英语辅导]
 https://www.iqiyi.com/v_19rse66y2s.html#curid=2997245800_e14c7f089caf51057329c4e0da2373b2
+线性代数
+https://www.acfun.cn/v/ac16758662_1
 
 
 ## [边下边播学习]
