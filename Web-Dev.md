@@ -58,3 +58,6 @@ https://www.jianshu.com/p/8033ef83a8ed
 curl -s "https://get.sdkman.io" | bash
 
 source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+## [百度开发者平台]
+https://api.fanyi.baidu.com/api/trans/product/desktop
