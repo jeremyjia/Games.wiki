@@ -38,6 +38,7 @@ https://www.runoob.com/nodejs/nodejs-restful-api.html
 ## [考研英语辅导]
 https://www.iqiyi.com/v_19rse66y2s.html#curid=2997245800_e14c7f089caf51057329c4e0da2373b2
 https://www.acfun.cn/v/ac14418397_24#album=5022644
+https://www.bilibili.com/video/BV1C54y1U7Rr?from=search&seid=6766926405826223641
 
 ## [考研数学辅导]
 https://www.acfun.cn/v/ac16758662_1
