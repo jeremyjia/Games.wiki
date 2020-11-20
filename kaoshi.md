@@ -1,4 +1,16 @@
 ### 政治
 1. 肖八 https://www.bilibili.com/video/BV1bK4y1E7hR?p=17
 
+### 数学
+1. 张宇十一特训 
+https://www.acfun.cn/v/ac18830050_3
+https://www.acfun.cn/v/ac18491232
+2. 张宇2020部分资料
+   2.1 https://www.bilibili.com/video/BV1YJ4116769?p=7
+   2.2 冲刺 https://www.bilibili.com/video/BV1e7411P7Jv?p=2 
+
+武忠祥
+1. https://www.bilibili.com/video/BV18Z4y1V7pj?from=search&seid=15565831611503985228
+2. 新大纲分析 https://www.bilibili.com/video/BV1Z54y1278R?from=search&seid=14699159009908481799
+
 
