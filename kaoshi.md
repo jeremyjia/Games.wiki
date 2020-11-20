@@ -11,14 +11,17 @@ https://www.acfun.cn/v/ac18491232
    2.1 https://www.bilibili.com/video/BV1YJ4116769?p=7
    2.2 冲刺 https://www.bilibili.com/video/BV1e7411P7Jv?p=2 
 
-### 武忠祥
+**武忠祥**
 1. https://www.bilibili.com/video/BV18Z4y1V7pj?from=search&seid=15565831611503985228
 2. 新大纲分析 https://www.bilibili.com/video/BV1Z54y1278R?from=search&seid=14699159009908481799
 3. 2020冲刺https://www.bilibili.com/video/BV1RJ411i7WL?from=search&seid=8650830233192274798
 4. 2021强化 https://www.bilibili.com/video/BV1va4y1x7B4?p=36
 
-### 李永乐
+**李永乐**
 https://www.bilibili.com/video/BV1Bf4y1U7zn?p=12
+
+### 英语
+https://www.bilibili.com/video/av74238653/
 
 ### 计算机
 https://www.cnblogs.com/luckid/p/4282449.html
