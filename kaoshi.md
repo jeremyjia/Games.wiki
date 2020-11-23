@@ -25,7 +25,7 @@ https://www.bilibili.com/video/BV1Bf4y1U7zn?p=12
 https://www.bilibili.com/video/av74238653/
 
 ### 计算机
-https://www.cnblogs.com/luckid/p/4282449.html
-数据结构 https://www.acfun.cn/v/ac17411583_34
-数据结构试题 https://www.acfun.cn/v/ac13596494_163
+1. 课程 https://www.cnblogs.com/luckid/p/4282449.html
+2. 数据结构 https://www.acfun.cn/v/ac17411583_34
+3. 数据结构试题 https://www.acfun.cn/v/ac13596494_163
 
