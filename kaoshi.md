@@ -19,7 +19,8 @@ https://www.acfun.cn/v/ac18491232
 5. https://www.bilibili.com/video/BV15p4y1C7KL?from=search&seid=12808885546209163169
 
 **李永乐**
-https://www.bilibili.com/video/BV1Bf4y1U7zn?p=12
+1. https://www.bilibili.com/video/BV1Bf4y1U7zn?p=12
+2. 强化2021 https://www.acfun.cn/v/ac18282152_4
 
 ### 英语
 https://www.bilibili.com/video/av74238653/
