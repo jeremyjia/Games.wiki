@@ -24,6 +24,7 @@ https://www.acfun.cn/v/ac18491232
 
 ### 英语
 https://www.bilibili.com/video/av74238653/
+https://www.bilibili.com/video/BV1ka4y1p7Dm?from=search&seid=4450907159216719344
 
 ### 计算机
 1. 课程 https://www.cnblogs.com/luckid/p/4282449.html
