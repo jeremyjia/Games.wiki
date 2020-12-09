@@ -7,7 +7,8 @@
 1. 张宇十一特训 
 https://www.acfun.cn/v/ac18830050_3
 https://www.acfun.cn/v/ac18491232
-https://www.acfun.cn/v/ac20127567
+https://www.acfun.cn/v/ac201275672021
+考研数学张宇十一特训营14 第六天下午https://www.acfun.cn/v/ac18491232
 2. 张宇2020部分资料
    2.1 https://www.bilibili.com/video/BV1YJ4116769?p=7
    2.2 冲刺 https://www.bilibili.com/video/BV1e7411P7Jv?p=2 
