@@ -1,7 +1,7 @@
 ### 政治
 1. 肖八 https://www.bilibili.com/video/BV1bK4y1E7hR?p=17
 2. 肖四2020 https://www.bilibili.com/video/BV1XJ411k7H2/?spm_id_from=333.788.videocard.6
-3. 
+3. https://www.acfun.cn/v/ac19693121
 
 ### 数学
 1. 张宇十一特训 
