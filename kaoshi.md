@@ -2,6 +2,7 @@
 1. 肖八 https://www.bilibili.com/video/BV1bK4y1E7hR?p=17
 2. 肖四2020 https://www.bilibili.com/video/BV1XJ411k7H2/?spm_id_from=333.788.videocard.6
 3. https://www.acfun.cn/v/ac19693121
+4. 肖四2021，选择题解析 https://www.bilibili.com/video/BV1hZ4y1g7qP/?spm_id_from=trigger_reload
 
 ### 数学
 1. 张宇十一特训 
