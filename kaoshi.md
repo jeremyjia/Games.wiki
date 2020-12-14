@@ -6,7 +6,7 @@
 
 ### 数学
 1. 张宇十一特训 
-https://www.acfun.cn/v/ac18830050_3
+https://www.acfun.cn/v/ac20195009_4
 https://www.acfun.cn/v/ac18491232
 https://www.acfun.cn/v/ac201275672021
 考研数学张宇十一特训营14 第六天下午https://www.acfun.cn/v/ac18491232
