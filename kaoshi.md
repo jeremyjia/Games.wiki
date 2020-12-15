@@ -24,6 +24,7 @@ https://www.acfun.cn/v/ac201275672021
 **李永乐**
 1. https://www.bilibili.com/video/BV1Bf4y1U7zn?p=12
 2. 强化2021 https://www.acfun.cn/v/ac18282152_4
+3. 6套卷, https://www.bilibili.com/video/BV1vv411t7Ac?p=3
 
 ### 英语
 https://www.bilibili.com/video/av74238653/
