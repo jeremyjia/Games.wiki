@@ -15,6 +15,7 @@ https://www.acfun.cn/v/ac201275672021
    2.2 冲刺 https://www.bilibili.com/video/BV1e7411P7Jv?p=2 
 3. 八套卷部分解析 https://www.bilibili.com/video/BV1v54y167jL/?spm_id_from=333.788.recommend_more_video.0
 https://www.bilibili.com/video/BV1rp4y167V6?p=2
+https://www.bilibili.com/video/BV1fa411c7id?p=16
 
 **武忠祥**
 1. https://www.bilibili.com/video/BV18Z4y1V7pj?from=search&seid=15565831611503985228
