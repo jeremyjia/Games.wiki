@@ -29,3 +29,6 @@ fbf22eeec3879587c82a8427d93cf682c13a2f89
   "message": "API rate limit exceeded for 123.115.139.33. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)",
   "documentation_url": "https://developer.github.com/v3/#rate-limiting"
 }
+
+删除某次的commit
+https://www.cnblogs.com/meetuj/p/14680419.html
