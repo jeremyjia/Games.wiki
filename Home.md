@@ -8,8 +8,8 @@ Welcome to the Games wiki!
 
 
 
-友情链接
+#友情链接
 JeremyJia唱吧
 https://changba.com/s/bCc90lrSHQfh98Y6VDWp3A?&cbcode=Kxhsv6044ik&from=pcrecommend
-全民K歌
+# 全民K歌
 https://node.kg.qq.com/personal?uid=6a9a9b8222293f8231&appsource=&stay=1
